@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<!-- saved from url=(0037)http://127.0.0.1:5500/index.html#cart -->
+<html lang="no"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Bokhandel</title>
+    <link rel="stylesheet" href="./Digital Bokhandel_files/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>📚 Digital Bokhandel</h1>
+        <p>Les, lær og utvikle deg selv!</p>
+
+        <nav>
+            <a href="http://127.0.0.1:5500/index.html#books">Bøker</a>
+            <a href="http://127.0.0.1:5500/index.html#cart">Handlekurv 🛒</a>
+            <span id="cart-count">0</span>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Bokoversikt -->
+        <section id="books">
+            <h2>Våre bøker</h2>
+
+            <div class="book-container">
+
+                <article class="book">
+                    <img src="./Digital Bokhandel_files/friends.jpg" alt="How to Win Friends and Influence People">
+
+                    <h3>How to Win Friends and Influence People</h3>
+                    <p>Dale Carnegie</p>
+                    <p>299 kr</p>
+
+                    <button onclick="addToCart(1)">
+                        Legg i handlekurv
+                    </button>
+                </article>
+
+                <article class="book">
+                    <img src="./Digital Bokhandel_files/7habits.jpg" alt="The 7 Habits of Highly Effective People">
+
+                    <h3>The 7 Habits of Highly Effective People</h3>
+                    <p>Stephen R. Covey</p>
+                    <p>349 kr</p>
+
+                    <button onclick="addToCart(2)">
+                        Legg i handlekurv
+                    </button>
+                </article>
+
+                <article class="book">
+                    <img src="./Digital Bokhandel_files/speaking.jpg" alt="The Quick and Easy Way to Effective Speaking">
+
+                    <h3>The Quick and Easy Way to Effective Speaking</h3>
+                    <p>Dale Carnegie</p>
+                    <p>249 kr</p>
+
+                    <button onclick="addToCart(3)">
+                        Legg i handlekurv
+                    </button>
+                </article>
+
+                <article class="book">
+                    <img src="./Digital Bokhandel_files/april.jpg" alt="April Mindset">
+
+                    <h3>April Mindset</h3>
+                    <p>Mindset og personlig utvikling</p>
+                    <p>199 kr</p>
+
+                    <button onclick="addToCart(4)">
+                        Legg i handlekurv
+                    </button>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Handlekurv -->
+        <section id="cart">
+            <h2>🛒 Min handlekurv</h2>
+
+            <ul id="cart-items">
+                <!-- JavaScript viser bøkene her -->
+            </ul>
+
+            <h3>
+                Antall bøker:
+                <span id="cart-total-count">0</span>
+            </h3>
+
+            <h3>
+                Totalpris:
+                <span id="total-price">0</span> kr
+            </h3>
+
+            <button onclick="clearCart()">
+                Tøm handlekurven
+            </button>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Digital Bokhandel © 2026</p>
+    </footer>
+
+    <script src="./Digital Bokhandel_files/script.js.last ned"></script>
+
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+
+
+</body></html>
